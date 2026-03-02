@@ -1,0 +1,455 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ESTILOS DEL NAVBAR ============================================== */
+.container_logo {
+  width: 90px;
+}
+
+.container_logo img {
+  width: 100%;
+}
+
+.logo_alcaldia {
+  width: 200px;
+}
+.logo_alcaldia img {
+  width: 100%;
+}
+
+.navbar {
+  position: relative;
+}
+
+.navbar::after {
+  content: ""; /* Crear el pseudo-elemento */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px; /* Altura del borde inferior */
+  background: linear-gradient(to right, #c80505, #6a0300); /* Gradiente lila */
+}
+
+.container_resolucion {
+  display: flex;
+  height: 100%;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.container_resolucion_text {
+  width: 190px;
+  height: auto;
+  /* background: red; */
+}
+/* ESTILOS DEL MAIN (SECCION PRINCIPAL) ===================================== */
+.container_pricipal {
+  width: 100%;
+  /* background: blue;   */
+  height: auto;
+  min-height: calc(100vh - 104px);
+
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  background: #eae8e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.container_btn_whatsapp {
+  position: fixed;
+  bottom: 90px;
+  right: 30px;
+  width: 70px;
+  height: 70px;
+  z-index: 700;
+  /* background: blue; */
+}
+
+.container_img_principal_stundent {
+  width: 500px;
+  background-image: url("/assets/estudiante.jpeg");
+  background-position: center;
+  background-size: cover;
+  height: 625px;
+}
+
+.container_tilte {
+  /* z-index: 2; */
+  text-align: center;
+  max-width: 600px;
+  /* height: auto; */
+  width: 100%;
+  /* background: red; */
+  text-align: left;
+  padding: 20px;
+}
+
+.container_tilte h1 {
+  color: #222121;
+  font-size: 3.5rem;
+  max-width: 800px;
+  width: 100%;
+  font-weight: 700;
+  /* background: blue; */
+}
+
+.container_pricipal::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.07);
+  z-index: 1;
+}
+
+/* ESTILOS DE LA SEGUNDA SECCION (MISION Y VISION) */
+
+.mision_vision_container_principal {
+  min-height: 100vh;
+  width: 100%;
+  /* background: #f8f9fa; */
+  padding-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* color: #fff; */
+  flex-direction: column;
+  /* gap: 4px; */
+  position: relative;
+  /* background: #6d0000; */
+  /* color: #fff; */
+}
+
+.container_mision,
+.container_vision {
+  /* max-width: 1000px; */
+  width: 100%;
+  /* min-height: 120px; */
+  height: auto;
+  padding: 25px;
+  padding-top: 50px;
+  /* border: 1px solid red; */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.container_mision p,
+.container_vision p {
+  max-width: 1000px;
+  width: 100%;
+  /* min-height: 120px; */
+  height: auto;
+  padding: 25px;
+  padding-top: 50px;
+  /* border: 1px solid red; */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin: auto;
+}
+
+.container_vision {
+  width: 100%;
+  padding-top: 100px;
+  padding-bottom: 50px;
+  background: #aa2828;
+  position: relative;
+  color: #fff;
+}
+
+.container_title_mision h2 {
+  border-bottom: 2px solid #a01b1b;
+  width: 120px;
+  margin: 0 auto;
+}
+
+.container_mision p,
+.container_vision p {
+  font-size: 20px;
+}
+
+.container_parallax {
+  position: absolute;
+  left: 0;
+  top: 0;
+  /* height: 200px; */
+  width: 100%;
+}
+
+.container_parallax svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ESTILOS DE LA TABLA=================== */
+
+.container_principal_matriculas {
+  width: 100%;
+  padding-top: 50px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.container_tabla {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  margin: auto;
+  padding-top: 100px;
+  padding: 100px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #444;
+}
+
+th {
+  background-color: #800b0b;
+  color: white;
+}
+
+tr:hover {
+  background: #f8f9fa;
+}
+
+/* Alternar colores de celdas dentro de cada fila */
+tr:nth-child(odd) td:nth-child(odd) {
+  background-color: #f8f9fa; /* color para celdas impares en filas impares */
+}
+
+tr:nth-child(odd) td:nth-child(even) {
+  background-color: #e2e2e2; /* color para celdas pares en filas impares */
+}
+
+tr:nth-child(odd) td:nth-child(odd) {
+  background-color: #e2e2e2; /* color para celdas impares en filas pares */
+}
+
+/* FOOTER ESTILOS=============================== */
+footer {
+  background-color: #464646; /* Fondo oscuro */
+  color: white; /* Texto blanco */
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+footer a {
+  color: #ffd700; /* Color dorado para el enlace */
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline; /* Subraya el enlace al pasar el ratón */
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* Media Query para pantallas más pequeñas */
+@media (max-width: 768px) {
+  .container_tilte h1 {
+    font-size: 2.5rem; /* Reducir tamaño del texto en pantallas pequeñas */
+    padding: 15px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container_tilte h1 {
+    font-size: 2rem; /* Aún más pequeño en dispositivos muy pequeños */
+    padding: 10px;
+    text-align: center;
+  }
+}
+
+.container_reseña_historica {
+  min-height: 300px;
+  width: 100%;
+
+  /* color: #fff; */
+
+  text-align: center;
+
+  position: relative;
+  background: #f1f0f0;
+  padding-top: 150px;
+}
+
+.container_reseña_historica h2 {
+  margin-top: 100px;
+}
+
+.cards_section {
+  width: 100%;
+  background: #f8f9fa;
+}
+
+.container_cards {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  margin: 0 auto;
+  min-height: 400px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  width: 330px;
+  height: auto;
+  text-align: center;
+  min-height: 350px;
+}
+
+.container_principal_images_and_video {
+  width: 100%;
+  background: #efeeee;
+}
+
+.container_principal_student_and_text {
+  width: 100%;
+  background: #eeeded;
+}
+
+.container_images_and_video {
+  margin: 0 auto;
+  max-width: 1200px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.container_image_estudiantes {
+  width: 450px;
+}
+
+.container_image_estudiantes img {
+  width: 100%;
+}
+
+.container_video_estudiantes {
+  width: 450px;
+}
+
+.container_video_estudiantes video {
+  width: 100%;
+}
+
+.container_text_student {
+  width: 500px;
+  height: auto;
+}
+
+.container_text_student h2 {
+  /* font-size: 50px; */
+  text-align: center;
+  color: #444;
+}
+
+.container_principal_instalaciones {
+  width: 100%;
+  min-height: 400px;
+  background: #eeb84c;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.container_carrusel {
+  width: 100%;
+  max-width: 700px;
+}
+
+.container_text_instalaciones {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+
+  /* background: red; */
+}
+
+.container_text_instalaciones h2 {
+  font-weight: 800;
+  font-size: 40px;
+}
+
+.container_img_carrusel {
+  width: 390px;
+  margin: auto;
+  min-height: 550px;
+  display: flex;
+}
+
+.container_img_carrusel img {
+  width: 100%;
+}
+
+.container_mapa {
+  max-width: 500px;
+  width: 100%;
+  /* padding: 40px; */
+  height: 290px;
+  overflow: hidden;
+  border: 10px solid #fff;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+.container_mapa iframe {
+  width: 100%;
+}
